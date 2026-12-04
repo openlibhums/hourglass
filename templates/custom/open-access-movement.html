@@ -35,21 +35,7 @@
         {% endcomponent_block %}
       </div>
       <div class="relative max-lg:mt-56 lg:mt-28">
-        <aside
-          class="
-            relative left-0 motion-safe:rallax
-            motion-reduce:max-lg:-top-32 motion-reduce:lg:-top-40 motion-safe:-top-64
-          ">
-          <img
-            class="absolute z-0 w-16 h-16 max-lg:left-56 lg:left-52 max-lg:top-12 lg:top-16"
-            src="{% static 'hourglass/media/backgrounds/circle-red.svg' %}"
-            alt="">
-          <img
-            class="absolute z-10 max-lg:-left-20 lg:-left-44 max-lg:top-0 lg:-top-16"
-            src="{% static 'hourglass/media/backgrounds/circle-blue-textured.png' %}"
-            width="434"
-            alt="">
-        </aside>
+        {% include "custom/open-access-movement-halfway.html" %}
         <aside
           class="
             relative max-lg:hidden top-64

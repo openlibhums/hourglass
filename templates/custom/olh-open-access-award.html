@@ -4,7 +4,7 @@
 {% load component_tags %}
 
 {% block meta_description %}
-  {% include "elements/meta_description.html" with desc="We are part of a broader political movement. Read on to find out more about the visionary scholar-activists that made this political movement possible." %}
+  {% include "elements/meta_description.html" with desc="The OLH Open Access Award is a fund dedicated to promoting the benefits and impact of open access to humanities scholars and disciplines, and to knowledge worldwide." %}
 {% endblock meta_description %}
 
 {% block body %}
@@ -33,21 +33,7 @@
         {% endcomponent_block %}
       </div>
       <div class="relative max-lg:mt-56 lg:mt-28">
-        <aside
-          class="
-            relative left-0 motion-safe:rallax
-            motion-reduce:max-lg:-top-32 motion-reduce:lg:-top-40 motion-safe:-top-64
-          ">
-          <img
-            class="absolute z-0 w-16 h-16 max-lg:left-56 lg:left-52 max-lg:top-12 lg:top-16"
-            src="{% static 'hourglass/media/backgrounds/circle-red.svg' %}"
-            alt="">
-          <img
-            class="absolute z-10 max-lg:-left-20 lg:-left-44 max-lg:top-0 lg:-top-16"
-            src="{% static 'hourglass/media/backgrounds/circle-blue-textured.png' %}"
-            width="434"
-            alt="">
-        </aside>
+        {% include "custom/open-access-movement-halfway.html" %}
         <aside
           class="
             relative max-lg:hidden top-64
@@ -78,8 +64,10 @@
           below for the international impact of our projects since 2020.</p>
         {% endcomponent_block %}
       </div>
-      <div class="relative  max-lg:mt-16 lg:mt-28">
-        {% component_block "page_section" labelledby="???????????????????" bg="bg-white" prose=False width="full" margin="narrow" %}
+    </div>
+    <div class="container mx-auto max-w-screen-3xl">
+      <div class="relative max-lg:mt-16 lg:mt-28">
+        {% component_block "page_section" labelledby="mapping-the-impact" bg="bg-white" prose=False width="full" margin="narrow" %}
           {% include "custom/olh-open-access-award-maps.html" %}
         {% endcomponent_block %}
       </div>
@@ -244,8 +232,11 @@
         {% endcomponent_block %}
       </div>
       <div class="relative max-lg:mt-16 lg:mt-28">
+        {% include "custom/open-access-movement-halfway.html" %}
         {% component_block "page_section" anchor="right" labelledby="award-winner-spotlight" %}
-          <h2 id="award-winner-spotlight">Award winner spotlight: Open Access India.</h2>
+          <h2 id="award-winner-spotlight">
+            Award winner spotlight:<br> Open Access India.
+          </h2>
           <p>In 2024, the OLH funded two diamond open access capacity building
           and advocacy workshops in India with an award of £500. Both workshops
           marked a significant step toward fostering a culture of open and
