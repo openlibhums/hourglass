@@ -1,0 +1,76 @@
+<svg
+   version="1.1"
+   x="0px"
+   y="0px"
+   class="max-w-full"
+   viewBox="0 0 41.400001 42.400002"
+   id="svg4"
+   sodipodi:docname="olh-award-impact-icon.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   width="41.400002"
+   height="42.400002"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.051282"
+     inkscape:cx="95.533614"
+     inkscape:cy="108.15126"
+     inkscape:window-width="2560"
+     inkscape:window-height="1403"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg4" />
+  <defs
+     id="defs2">
+    <filter
+       id="glow"
+       x="-0.3"
+       y="-0.3"
+       width="1.725"
+       height="1.7666667">
+      <feGaussianBlur
+         in="SourceAlpha"
+         stdDeviation="3"
+         id="feGaussianBlur1" />
+      <feOffset
+         dx="3"
+         dy="4"
+         result="b"
+         id="feOffset1" />
+      <feFlood
+         flood-color="#167AA1"
+         flood-opacity="0.55"
+         id="feFlood1" />
+      <feComposite
+         in2="b"
+         operator="in"
+         id="feComposite1" />
+      <feMerge
+         id="feMerge2">
+        <feMergeNode
+           id="feMergeNode1" />
+        <feMergeNode
+           in="SourceGraphic"
+           id="feMergeNode2" />
+      </feMerge>
+    </filter>
+  </defs>
+  <circle
+     id="impact-icon"
+     cx="19.200001"
+     cy="19.200001"
+     r="12"
+     fill="#f2a865"
+     filter="url(#glow)" />
+</svg>

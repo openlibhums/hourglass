@@ -1,0 +1,94 @@
+<svg
+   version="1.1"
+   x="0px"
+   y="0px"
+   class="max-w-full"
+   viewBox="0 0 34 34"
+   id="svg4"
+   sodipodi:docname="olh-award-winners-icon.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   width="34"
+   height="34"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="4.3151644"
+     inkscape:cx="165.34712"
+     inkscape:cy="37.773763"
+     inkscape:window-width="2560"
+     inkscape:window-height="1403"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg4" />
+  <defs
+     id="defs2">
+    <filter
+       id="glow"
+       x="-0.30000001"
+       y="-0.30000001"
+       width="1.725"
+       height="1.7666667">
+      <feGaussianBlur
+         in="SourceAlpha"
+         stdDeviation="3"
+         id="feGaussianBlur1" />
+      <feOffset
+         dx="3"
+         dy="4"
+         result="b"
+         id="feOffset1" />
+      <feFlood
+         flood-color="#167AA1"
+         flood-opacity="0.55"
+         id="feFlood1" />
+      <feComposite
+         in2="b"
+         operator="in"
+         id="feComposite1" />
+      <feMerge
+         id="feMerge2">
+        <feMergeNode
+           id="feMergeNode1" />
+        <feMergeNode
+           in="SourceGraphic"
+           id="feMergeNode2" />
+      </feMerge>
+    </filter>
+  </defs>
+  <g
+     id="award-winners-icon"
+     transform="translate(-16,-16)">
+    <circle
+       cx="33"
+       cy="33"
+       r="17"
+       fill="#e94b33"
+       fill-opacity="0.45"
+       id="circle2" />
+    <circle
+       cx="33"
+       cy="33"
+       r="11"
+       fill="#e94b33"
+       fill-opacity="0.6"
+       id="circle3" />
+    <circle
+       cx="33"
+       cy="33"
+       r="6"
+       fill="#e94b33"
+       fill-opacity="1"
+       id="circle4" />
+  </g>
+</svg>

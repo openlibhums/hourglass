@@ -1,0 +1,303 @@
+{% extends "press/cms/page.html" %}
+
+{% load static %}
+{% load component_tags %}
+
+{% block meta_description %}
+  {% include "elements/meta_description.html" with desc="The OLH Open Access Award is a fund dedicated to promoting the benefits and impact of open access to humanities scholars and disciplines, and to knowledge worldwide." %}
+{% endblock meta_description %}
+
+{% block body %}
+  <article aria-labelledby="h1">
+    <div class="container mx-auto max-w-screen-xl">
+      <div
+        class="relative max-lg:mt-52">
+        {% include 'custom/open-access-opener.html' %}
+        {% include 'custom/generic-h1.html' with h1="The OLH open <br>access award." %}
+      </div>
+      <div class="relative lg:mt-28">
+        {% component_block "page_intro" color="orange" %}
+          {% fill "column_one" %}
+            <p class="lead">The OLH Open Access Award is a fund dedicated to
+            promoting the benefits and impact of open access to humanities
+            scholars and disciplines, and to knowledge worldwide.</p>
+          {% endfill %}
+          {% fill "column_two" %}
+            <p>With these annual awards, we champion projects that further our
+            commitment to creating an open access scholarly environment within
+            academia and beyond. Recognising the vital importance of global
+            innovation in open scholarship, we fund projects that reflect our
+            mission: to support and extend open access to scholarship in the
+            humanities – for free, for everyone, for ever.</p>
+          {% endfill %}
+        {% endcomponent_block %}
+      </div>
+      <div class="relative max-lg:mt-56 lg:mt-28">
+        {% include "custom/open-access-movement-halfway.html" %}
+        <aside
+          class="
+            relative max-lg:hidden top-64
+            max-sm:-right-40 sm:max-md:-right-28 md:max-lg:-right-16
+          ">
+          <img
+            class="z-10 absolute w-64 h-192 top-28 -right-40"
+            src="{% static 'hourglass/media/backgrounds/bars-vertical-orange-three-triangle-blue.svg' %}"
+            alt="">
+          <img
+            class="absolute z-0 top-[38rem] -right-60 max-w-md"
+            srcset="
+              {% static 'hourglass/media/backgrounds/square-blue-textured.png' %} 335w,
+              {% static 'hourglass/media/backgrounds/square-blue-textured-lg.png' %} 669w
+            "
+            src="{% static 'hourglass/media/backgrounds/square-blue-textured-lg.png' %}"
+            sizes="(max-width: 1024px) 335px, 669px"
+            alt="">
+        </aside>
+        {% component_block "page_section" anchor="left" labelledby="our-reach" %}
+          <h2 id="our-reach">Our reach</h2>
+          <p class="font-semibold">Launched in 2020, the OLH has made 17 awards to date,
+          providing seed funding for open access initiatives across the globe.</p>
+          <p>In 2026 alone, OLH award funds are helping to safeguard access to
+          presidential archives in Chile, preserve Tibetan culture, help African
+          humanities journals, educate early career researchers in Australia,
+          and improve publishing infrastructures in North India. See the map
+          below for the international impact of our projects since 2020.</p>
+        {% endcomponent_block %}
+      </div>
+    </div>
+    <div class="container mx-auto max-w-screen-3xl">
+      <div class="relative max-lg:mt-16 lg:mt-28">
+        {% component_block "page_section" labelledby="mapping-the-impact" bg="bg-white" prose=False width="full" margin="narrow" %}
+          {% include "custom/olh-open-access-award-maps.html" %}
+        {% endcomponent_block %}
+      </div>
+    </div>
+    <div class="scroll-container relative">
+      <nav
+        aria-label="Timeline navigation"
+        class="container mx-auto max-w-screen-xl max-lg:hidden z-40 sticky top-28 right-0">
+        <div class="absolute right-0 max-xl:right-16 xl:right-36">
+          <ul
+            id="scroll-menu"
+            class="
+              p-6 bg-blue font-poppins-bold text-xl text-white
+              w-24 flex flex-col items-left
+            ">
+            <li><a href="#step2020">2020</a></li>
+            <li><a href="#step2023">2023</a></li>
+            <li><a href="#step2024">2024</a></li>
+            <li><a href="#step2025">2025</a></li>
+            <li><a href="#step2026">2026</a></li>
+          </ul>
+          <img
+            class="w-24"
+            src="{% static 'hourglass/media/backgrounds/triangle-blue-short.svg' %}"
+            alt="">
+        </div>
+      </nav>
+      <div class="container mx-auto max-w-screen-xl">
+        <div class="relative max-lg:mt-56 lg:mt-28">
+          <aside
+            class="
+              relative right-12 motion-safe:rallax
+              motion-reduce:max-lg:-top-32 motion-reduce:lg:-top-40 motion-safe:-top-36
+            ">
+            <img
+              class="absolute z-0 right-0 max-lg:top-0 lg:-top-24"
+              src="{% static 'hourglass/media/backgrounds/circle-blue-textured.png' %}"
+              width="434"
+              alt="">
+            <img
+              class="absolute z-10 w-16 h-16 right-0 max-lg:top-12 lg:-top-12"
+              src="{% static 'hourglass/media/backgrounds/circle-red.svg' %}"
+              alt="">
+          </aside>
+          <div
+            class="
+              relative before:z-30 before:block before:absolute
+              before:inset-y-0 before:w-[50vw]
+              max-lg:before:left-1/2 lg:before:right-1/2
+              before:bg-orange
+            ">
+            <section
+              aria-labelledby="olh-open-access-award-winners"
+              class="
+                px-8 max-lg:py-8 lg:py-24 max-w-3xl bg-orange
+                prose lg:prose-lg z-40 relative
+              ">
+              <h2 id="olh-open-access-award-winners">
+                OLH Open Access Award winners.
+              </h2>
+              <p>So far, we have awarded funding to 17 global projects since 2020.
+              Here is our timeline of funded projects to date – congratulations to
+              all the awardees, and a huge thank you to
+              <a href="https://www.openlibhums.org/plugins/supporters/"
+                target="_blank">our
+                supporters</a> in making these awards possible.</p>
+            </section>
+          </div>
+        </div>
+        {% component_block "timeline_section" alternate="odd" step="2020" %}
+          <p>In 2020, Dr Rose Harris-Birtill established the OLH Open Access
+          Awards to help address a scarcity of funding for new open access
+          initiatives, with the awards dedicated to providing seed funding to help
+          fledgling open access projects across the globe. In its first year, the
+          OLH made two awards to support open access projects in the National
+          <strong>Library of Kosovo</strong> and the <strong>Open Access Digital
+            Theological Library</strong> (US / international).</p>
+          <div class="flex max-lg:items-start max-lg:flex-col gap-8">
+            {% with rel_path="https://www.openlibhums.org/news/379/" label="Learn more" labelledby="" describedby="step2020" %}
+              {% include "custom/button-action-blue.html" %}
+            {% endwith %}
+          </div>
+        {% endcomponent_block %}
+        {% component_block "timeline_section" alternate="even" step="2023" %}
+          <p>After a pause during the global pandemic, the OLH Open Access Awards
+          resumed in 2023, making three awards: to <strong>University College
+            Cork</strong> for its
+          Data Papers project (Ireland), and to the diamond open access journals
+          <strong>Grassroots: Journal of Political Ecology</strong>
+          (UK, Switzerland, Ecuador, US, the Netherlands) and 
+          <strong>Post45 Journal</strong> (US).</p>
+          <div class="flex max-lg:items-start max-lg:flex-col gap-8">
+            {% with rel_path="https://www.openlibhums.org/news/658/" label="Learn more" labelledby="" describedby="step2023" %}
+              {% include "custom/button-action-blue.html" %}
+            {% endwith %}
+          </div>
+        {% endcomponent_block %}
+        {% component_block "timeline_section" alternate="odd" step="2024" %}
+          <p>In 2024, three awards were made; the projects that received funding
+          were <strong>Open Access India</strong>, <strong>Lancaster University
+            Library</strong> for its Open Access Launch Events (UK), and the 
+          <strong>International Sustainable Development Research Society</strong>
+          (Norway / international).</p>
+          <div class="flex max-lg:items-start max-lg:flex-col gap-8">
+            {% with rel_path="https://www.openlibhums.org/news/752/" label="Learn more" labelledby="" describedby="step2024" %}
+              {% include "custom/button-action-blue.html" %}
+            {% endwith %}
+          </div>
+        {% endcomponent_block %}
+        {% component_block "timeline_section" alternate="even" step="2025" %}
+          <p>In 2025, three awards were made to the projects <strong>Free to Publish,
+            Free to Read</strong> (Malaysia, Pakistan and Singapore),
+          <strong>Open Philosophy</strong> (Germany), and for the humanities dataset
+          exhibition <strong>Data as a Story</strong> at Liverpool John Moores
+          University (UK).</p>
+          <div class="flex max-lg:items-start max-lg:flex-col gap-8">
+            {% with rel_path="https://www.openlibhums.org/news/857/" label="Learn more" labelledby="" describedby="step2025" %}
+              {% include "custom/button-action-blue.html" %}
+            {% endwith %}
+          </div>
+        {% endcomponent_block %}
+        {% component_block "timeline_section" alternate="odd" step="2026" %}
+          <p>The year 2026 saw a record six funded projects in the biggest year of
+          the awards so far, taking the number of awarded projects to 17.</p>
+          <p>Funding was awarded to
+          <strong>Opening African Humanities</strong>,
+          <strong>Université de Lomé</strong>, Togo (West Africa);
+          <strong>Life of the Buddha Project</strong>, Institute for
+          Advanced Technology in the Humanities, University of Virginia (US),
+          <strong>Open Presidential Archives</strong>, Universidad Diego
+          Portales (Chile);
+          <strong>Open Humanities Publishing</strong>, Excelsia University
+            College (Australia);
+          <strong>Empowering Indian Scholarship</strong>, Central University
+            of Punjab (India) and the
+          <strong>Chilean Network of Digital Humanities</strong>,
+            Pontificia Universidad Católica de Chile (Chile).</p>
+          <div class="flex max-lg:items-start max-lg:flex-col gap-8">
+            {% with rel_path="https://www.openlibhums.org/news/983/" label="Learn more" labelledby="" describedby="step2026" %}
+              {% include "custom/button-action-blue.html" %}
+            {% endwith %}
+          </div>
+        {% endcomponent_block %}
+      </div>
+    </div>
+    <div class="container mx-auto max-w-screen-xl">
+      <div class="relative  max-lg:mt-16 lg:mt-28">
+        {% component_block "quote_frame_single" %}
+          {% component_block "quote" %}
+            {% fill "quote" %}
+              “We must continue to grow and strive to help those beyond our own
+              borders and likenesses, to give where there is greatest need, and to
+              ensure that we do not rest until open access truly means global
+              access to knowledge for all, regardless of means, circumstance, and
+              geography.”
+            {% endfill %}
+            {% fill "by" %}
+              <span class="font-poppins-bold">Dr Rose Harris-Birtill</span>,
+              OLH Open Access Awards founder.
+            {% endfill %}
+          {% endcomponent_block %}
+        {% endcomponent_block %}
+      </div>
+      <div class="relative max-lg:mt-16 lg:mt-28">
+        {% include "custom/open-access-movement-halfway.html" %}
+        {% component_block "page_section" anchor="right" labelledby="award-winner-spotlight" %}
+          <h2 id="award-winner-spotlight">
+            Award winner spotlight:<br> Open Access India.
+          </h2>
+          <p>In 2024, the OLH funded two diamond open access capacity building
+          and advocacy workshops in India with an award of £500. Both workshops
+          marked a significant step toward fostering a culture of open and
+          ethical scholarly communication in India. The workshops raised
+          awareness of models of OA publishing, focusing on diamond OA, and
+          explored ethical considerations in publishing, predatory practices and
+          Creative Commons (CC) licenses.</p>
+        {% endcomponent_block %}
+      </div>
+      <div class="relative  max-lg:mt-16 lg:mt-28">
+        {% component_block "quote_frame_single" %}
+          {% component_block "quote" %}
+            {% fill "quote" %}
+              “These workshops would not have been possible without the
+              generous support of the Open Library of Humanities (OLH). OLH’s
+              commitment to promoting inclusive, non-commercial, and
+              community-driven scholarly diamond open access publishing models
+              continues to inspire institutions worldwide.
+            {% endfill %}
+            {% fill "by" %}
+              <span class="font-poppins-bold">Priya Rangra</span>,
+              Library Assistant, Pasar Bharti, and Research Scholar, Central
+              University of Himachal Pradesh.
+            {% endfill %}
+          {% endcomponent_block %}
+        {% endcomponent_block %}
+      </div>
+      <div class="relative max-lg:mt-16 lg:mt-28">
+        {% component_block "page_section" anchor="right" labelledby="how-to-apply" %}
+          <h2 id="how-to-apply">How to apply.</h2>
+          <p>Awards are opened annually, with submissions generally running from
+          January to June. Active calls for applications are announced at the
+          start of the year on our news page and social media channels (see
+          <a href="https://bsky.app/profile/openlibhums.org"
+            target="_blank">OLH
+            on Bluesky</a> and <a href="https://www.facebook.com/OpenLibHums/"
+            target="_blank">OLH
+            on Facebook</a>), and contain full details on how and
+          what to submit. See also this
+          <a href="https://www.openlibhums.org/news/882/"
+            target="_blank">previous call for applications</a> so
+          you know what to expect.</p>
+        {% endcomponent_block %}
+      </div>
+      <div class="relative max-lg:mt-16 lg:mt-28">
+        {% component_block "page_section" anchor="left" bg="bg-blue" labelledby="help-us-support" %}
+          <h2 class="text-white" id="how-to-apply">Help us support more global open access projects.</h2>
+          <p>These awards only exist due to the generosity of our supporters (see
+          <a class="text-white" href="https://www.openlibhums.org/site/olh-model/"
+            target="_blank">how we’re funded</a>),
+          and we receive many more applications than we are able
+          to fund. If you like our work and would like to help us fund as many
+          projects as possible, please take a moment to
+          <a class="text-white" href="https://www.openlibhums.org/plugins/supporters/recommend-us/"
+            target="_blank">recommend us</a>
+          to your library or institution,
+          or <a class="text-white" href="https://www.openlibhums.org/contact/"
+            target="_blank">contact us</a> to make a donation.</p>
+        {% endcomponent_block %}
+      </div>
+      {% include 'custom/subscribe.html' %}
+    </div>
+  </article>
+{% endblock body %}
